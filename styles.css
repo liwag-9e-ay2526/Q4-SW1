@@ -1,0 +1,17 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    max-width: 350px;
+    margin: auto;
+    border-radius: 10px;
+}
+
+h2 {
+    margin-bottom: 10px;
+}
+
+#output {
+    font-weight: bold;
+}
